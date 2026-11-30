@@ -1,13 +1,14 @@
-# Informe de la biblioteca (2026-11-23)
+# Informe de la biblioteca (2026-11-30)
 
 Fichas: 184. Pendientes de tema y descripción: 0.
 
 ## Enlaces rotos
 
-- **Imitation Games** — https://web.archive.org/web/20180119102202/http://www.xenosystems.net/imitation-games/ → **sin copia encontrada**
+Ninguno.
 
 ## Para confirmar a mano
 
+- `theguardian-peter-thiel-lectures-antichrist` (https://www.theguardian.com/us-news/2025/oct/10/peter-thiel-lectures-antichrist): HTTP 403: la página bloquea visitas automáticas; confirmar a mano.
 - `land-kant-capital-incest` (https://doi.org/10.1080/09528828808576206): HTTP 403: confirmar a mano.
 - `land-machinic-desire` (https://doi.org/10.1080/09502369308582177): HTTP 403: confirmar a mano.
 - `dreyfus-heideggerian-ai` (https://www.sciencedirect.com/science/article/pii/S0004370207001452): HTTP 403: confirmar a mano.
@@ -21,7 +22,7 @@ Fichas: 184. Pendientes de tema y descripción: 0.
 - **The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence** (`firstmonday-13636`): sin imagen en la fuente
 - **Crítica del miserabilismo trascendental** (`librevista-critica-del-miserabilismo-trascendental-html`): imagen demasiado pequeña (300×112), probablemente un logo
 - **Nick Land: Capitalism is AI** (`retrochronic`): sin imagen en la fuente
-- **Imitation Games** (`web-archive-imitation-games`): sin imagen en la fuente
+- **Imitation Games** (`web-archive-imitation-games`): no se pudo descargar (sin respuesta)
 - **¿Hacia la tercera república española?** (`calvo-serer-tercera-republica`): Open Library: sin imagen en la fuente
 - **Terminator vs Avatar: Notas sobre el aceleracionismo** (`fisher-terminator-vs-avatar`): Open Library: sin imagen en la fuente
 - **Meltdown** (`land-meltdown`): sin imagen en la fuente
@@ -33,7 +34,7 @@ Fichas: 184. Pendientes de tema y descripción: 0.
 - **Is the Brain a Digital Computer?** (`searle-brain-digital-computer`): sin imagen en la fuente
 - **Computing Machinery and Intelligence** (`turing-computing-machinery`): sin imagen en la fuente
 - **Review of A Social History of Analytic Philosophy, by Christoph Schuringa** (`mind-fzag030`): sin imagen en la fuente
-- **Translating Chinese AI: From ‘Humanmade Intelligence’ to ‘Black Tech’** (`frost-translating-chinese-ai`): Open Library: sin imagen en la fuente
+- **Translating Chinese AI: From ‘Humanmade Intelligence’ to ‘Black Tech’** (`frost-translating-chinese-ai`): Open Library: no se pudo descargar (404)
 - **Introduction: Fleeting Forces and Clever Machinations** (`greenspan-konior-fleeting-forces`): Open Library: no se pudo descargar (404)
 - **British Society Since 1945** (`marwick-british-society-since-1945`): Open Library: no se pudo descargar (404)
 - **Noches de Califas** (`ramirez-noches-de-califas`): Open Library: sin imagen en la fuente
