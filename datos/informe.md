@@ -1,4 +1,4 @@
-# Informe de la biblioteca (2026-11-30)
+# Informe de la biblioteca (2026-12-07)
 
 Fichas: 184. Pendientes de tema y descripción: 0.
 
@@ -22,7 +22,7 @@ Ninguno.
 - **The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence** (`firstmonday-13636`): sin imagen en la fuente
 - **Crítica del miserabilismo trascendental** (`librevista-critica-del-miserabilismo-trascendental-html`): imagen demasiado pequeña (300×112), probablemente un logo
 - **Nick Land: Capitalism is AI** (`retrochronic`): sin imagen en la fuente
-- **Imitation Games** (`web-archive-imitation-games`): no se pudo descargar (sin respuesta)
+- **Imitation Games** (`web-archive-imitation-games`): no se pudo descargar (404)
 - **¿Hacia la tercera república española?** (`calvo-serer-tercera-republica`): Open Library: sin imagen en la fuente
 - **Terminator vs Avatar: Notas sobre el aceleracionismo** (`fisher-terminator-vs-avatar`): Open Library: sin imagen en la fuente
 - **Meltdown** (`land-meltdown`): sin imagen en la fuente
